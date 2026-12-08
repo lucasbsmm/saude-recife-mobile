@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "app-saude-recife",
-    "slug": "app-saude-recife",
+    "name": "Saúde Recife",
+    "slug": "saude-recife-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.sauderecife.mobile",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -22,6 +23,11 @@
     },
     "plugins": [
       "expo-secure-store"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "393064cf-cdcc-4f6a-ae95-9cee9b0f606a"
+      }
+    }
   }
 }
